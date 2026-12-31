@@ -1,5 +1,5 @@
 T501 Tablet 1.1 — Apple silicon, macOS 27
-
+(i have only tested on 14" macbook pro)
 For the SZ PING-IT T501 (USB 08f2:6811). Independent, locally signed build.
 
 1. Quit any running T501 driver from the menu bar. Drag T501 Tablet to
